@@ -41,7 +41,7 @@ SDS extends the BIDS standard by 1) integrating a broader array of data types (v
 
 ### 3.2.1 Filesystem and File Name Structure
 
-SDS follows the [BIDS Filesystem structure](https://bids-specification.readthedocs.io/en/stable/common-principles.html#filesystem-structure) and BIDS File Name structure](https://bids-specification.readthedocs.io/en/stable/common-principles.html#filenames) as closely as possible.  Of particular note: consistent with BIDS file names, the file extension is used to denote the file modality where this is possible (i.e, modalities that are only saved with one file extension), but where not possible, the characters after the final underscore in the final name denote modality.  For example, if saving an audio-only file using the Matroska file format (which allows for the storing of many modalities), one would end the file name with `_aud.mkv`.
+SDS follows the [BIDS Filesystem structure](https://bids-specification.readthedocs.io/en/stable/common-principles.html#filesystem-structure) and the [BIDS File Name structure](https://bids-specification.readthedocs.io/en/stable/common-principles.html#filenames) as closely as possible.  Of particular note: consistent with BIDS file names, the file extension is used to denote the file modality where this is possible (i.e, modalities that are only saved with one file extension), but where not possible, the characters after the final underscore in the final name denote modality.  For example, if saving an audio-only file using the Matroska file format (which allows for the storing of many modalities), one would end the file name with `_aud.mkv`.
 
 ?? need to fix figure so that you have raw/sub-????/ses-????/sds
 
